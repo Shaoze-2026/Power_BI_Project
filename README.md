@@ -1,6 +1,6 @@
-# Power BI Project Data Process & Dashboard
+# 📊Power BI Project Data Process & Dashboard
 
-## Introduction
+## 🔎Introduction
 This project contains：
 - Import and transformation data
 - Clean and shaping data
@@ -9,9 +9,9 @@ This project contains：
 - Usage DAX measures
 - Demonstrate a high-level dashboard
 
-## Skills Demonstrated
+## 🧾Skills Demonstrated
 
-### Import & Transform Data
+### 📩Import & Transform Data
 
 - onnected to data sources.
 - Cleaned and formatted raw data.
@@ -20,7 +20,7 @@ This project contains：
 - Created custom columns for transformation.
 - Loaded cleaned data into the model.
 
-### Data Modelling
+### 🗃️Data Modelling
 
 - Built relationships between tables.
 - Set correct cardinality and filter direction.
@@ -28,14 +28,14 @@ This project contains：
 - Created DAX measures and calculated columns.
 - Ensured consistent data types and keys.
 
-### Generate Report
+### 📋Generate Report
 
 - Built clear, interactive visuals.
 - Added filters and drill‑downs for exploration.
 - Applied consistent formatting and layout.
 - Used tooltips and labels to improve clarity.
 
-### Create Dashboard
+### 💻Create Dashboard
 
 - Combined key visuals into one dashboard.
 - Added KPIs, cards, and tiles.
@@ -43,5 +43,11 @@ This project contains：
 - Enabled cross‑visual interactions.
 - Published and shared for easy access.
 
-## Dashboard Demonstrated
+## 📈Dashboard Demonstrated
+
+<img src="images/Overview.png" width="600" height="450">
+
+<img src="images/Profit.png" width="600" height="450">
+
+<img src="images/Performance.png" width="600" height="450">
 
